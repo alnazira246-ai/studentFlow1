@@ -1,0 +1,5 @@
+# Invalid Example 4: Semantic Error (variable used before declaration)
+LET room = 5
+SHOW start_hour
+CLASS "ACS311" ROOM room AT 10
+

@@ -1,0 +1,14 @@
+# Valid Example 4: Repetition using WHILE ... DO ... END
+LET hour = 8
+LET end_hour = 14
+LET total_classes = 0
+
+WHILE hour < end_hour DO
+    CLASS "Tutorial " + (total_classes + 1) ROOM 4 AT hour
+    LET hour = hour + 2
+    LET total_classes = total_classes + 1
+END
+
+SHOW "Total tutorials scheduled: " + total_classes
+TIMETABLE
+

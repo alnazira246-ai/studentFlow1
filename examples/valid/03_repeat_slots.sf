@@ -1,0 +1,13 @@
+# Valid Example 3: Repetition using REPEAT ... DO ... END
+LET slot = 9
+LET session = 1
+
+REPEAT 3 DO
+    CLASS "ACS311 Lab " + session ROOM "LAB3" AT slot
+    LET slot = slot + 2
+    LET session = session + 1
+END
+
+SHOW "Scheduled 3 consecutive lab sessions."
+TIMETABLE
+

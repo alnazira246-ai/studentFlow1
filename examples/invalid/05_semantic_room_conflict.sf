@@ -1,0 +1,5 @@
+# Invalid Example 5: Semantic Error (Room double-booking conflict at same hour)
+CLASS "ACS311" ROOM 5 AT 10
+CLASS "MAT210" ROOM 5 AT 10
+TIMETABLE
+

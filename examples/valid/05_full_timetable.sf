@@ -1,0 +1,27 @@
+# Valid Example 5: Full university day planner combining all language features
+LET morning_start = 8
+LET credits_acs = 3
+LET credits_mat = 4
+LET total_credits = credits_acs + credits_mat
+
+SHOW "=== Daystar University Schedule Generator ==="
+SHOW "Total Credits: " + total_credits
+
+IF total_credits >= 6 THEN
+    SHOW "Workload: Heavy day (including afternoon lab)"
+    CLASS "ACS311" ROOM 5 AT morning_start
+    CLASS "MAT312" ROOM "LT2" AT morning_start + 2
+    CLASS "ACS311 Lab" ROOM "LAB1" AT 14
+ELSE
+    SHOW "Workload: Light day"
+    CLASS "ACS311" ROOM 5 AT morning_start
+END
+
+LET study_hour = 17
+REPEAT 2 DO
+    CLASS "Self Study" ROOM "Library" AT study_hour
+    LET study_hour = study_hour + 1
+END
+
+TIMETABLE
+
