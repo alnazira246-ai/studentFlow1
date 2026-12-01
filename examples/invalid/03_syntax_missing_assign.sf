@@ -1,0 +1,4 @@
+# Invalid Example 3: Syntax Error (missing '=' assignment operator)
+LET room 5
+CLASS "ACS311" ROOM room AT 10
+

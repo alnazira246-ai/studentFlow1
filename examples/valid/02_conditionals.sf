@@ -1,0 +1,14 @@
+# Valid Example 2: Conditional room allocation with IF / THEN / ELSE / END
+LET students = 65
+LET course = "ACS311"
+
+IF students >= 50 THEN
+    SHOW "Large class detected: assigning Lecture Hall 1"
+    CLASS course ROOM "LT1" AT 10
+ELSE
+    SHOW "Standard class size: assigning Room 5"
+    CLASS course ROOM 5 AT 10
+END
+
+TIMETABLE
+

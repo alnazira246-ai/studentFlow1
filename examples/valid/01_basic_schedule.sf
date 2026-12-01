@@ -1,0 +1,12 @@
+# Valid Example 1: Variable declarations, arithmetic, and basic class scheduling
+LET base_hour = 8
+LET lab_room = 5
+LET duration = 2
+
+CLASS "ACS311" ROOM lab_room AT base_hour
+CLASS "MAT210" ROOM 12 AT base_hour + duration
+CLASS "ICS220" ROOM lab_room AT base_hour + duration * 2
+
+SHOW "Total lecture hours booked: " + (duration * 3)
+TIMETABLE
+
